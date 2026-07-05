@@ -58,7 +58,7 @@ function renderProjects() {
         <p><span>Year</span>${project.year}</p>
       </div>
       <span class="project__arrow">↗</span>
-      <div class="project__preview" aria-hidden="true"><div style="background:${project.palette}"></div></div>
+      <div class="project__preview" aria-hidden="true"><div style="background-image:url('${project.image}');background-size:cover;background-position:center"></div></div>
     </article>
   `).join("");
 }
