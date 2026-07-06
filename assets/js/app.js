@@ -8,8 +8,8 @@ type: "iOS Startup",
 blurb: "A shared digital pet and widget designed to help couples stay connected through everyday interactions.",
 story: "Ziggy - Pet for Couples is an iOS relationship app centered around a virtual companion that both partners raise together. Built using SwiftUI, WidgetKit and Firebase, the experience turns simple actions like feeding, playing and sharing moments into a fun way of maintaining connection across distance.",
 image: "./assets/images/ziggy-for-two.png",
-inProgress: true,
-link: ""
+// inProgress: true,
+link: "https://apps.apple.com/us/app/ziggy-pet-for-couples/id6785883853"
 }
 ,
     {
