@@ -7,7 +7,7 @@ year: "2026",
 type: "iOS Startup",
 blurb: "A shared digital pet and widget designed to help couples stay connected through everyday interactions.",
 story: "Ziggy - Pet for Couples is an iOS relationship app centered around a virtual companion that both partners raise together. Built using SwiftUI, WidgetKit and Firebase, the experience turns simple actions like feeding, playing and sharing moments into a fun way of maintaining connection across distance.",
-image: "./assets/images/ziggy-for-two.png",
+image: "./assets/images/ziggy-for-two.webp",
 // inProgress: true,
 link: "https://apps.apple.com/us/app/ziggy-pet-for-couples/id6785883853"
 }
@@ -19,7 +19,7 @@ year: "2025",
 type: "AI Chrome Extension",
 blurb: "An AI companion that lives inside your browser and understands what you're viewing.",
 story: "Ziggy AI is a context-aware Chrome extension that helps users interact with web content without switching tabs. It can understand the current page, answer questions, summarize information and provide assistance directly inside the browsing experience through a playful virtual companion.",
-image: "./assets/images/ziggy-ai.png",
+image: "./assets/images/ziggy-ai.webp",
 link: "https://chromewebstore.google.com/detail/omapeelmihfdaliinnmbgpficaliocfl"
 },
     {
@@ -29,7 +29,7 @@ year: "2024",
 type: "Productivity Extension",
 blurb: "A distraction-free new tab experience built for focus, organization and daily productivity.",
 story: "Focus Tab transforms the default browser tab into a personal productivity hub. It combines task management, weather updates, focus tools, quick shortcuts and clean design into a single workspace that helps users start every browsing session with intention.",
-image: "./assets/images/focustab.png",
+image: "./assets/images/focustab.webp",
 link: "https://chromewebstore.google.com/detail/leiofepjjglilgnegnnppaglgdnpieen"
 },
     {
@@ -39,7 +39,7 @@ link: "https://chromewebstore.google.com/detail/leiofepjjglilgnegnnppaglgdnpieen
   type: "Client Website",
   blurb: "A professional financial advisory website designed to build trust and attract new clients.",
   story: "Designed and developed a modern website for CR Financial Advisors focused on clarity, credibility and lead generation. The platform presents financial services in a simple and approachable way while maintaining a professional and trustworthy brand presence.",
-  image: "./assets/images/crfinance.png",
+  image: "./assets/images/crfinance.webp",
   link: "https://crfinancialadvisors.com/"
 }
   ]
