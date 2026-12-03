@@ -1,186 +1,118 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0b0b0b" />
-     <link rel="icon" type="image/png" href="assets/images/Fevicon.png">
-    <meta name="description" content="Manrai Singh - designer and developer creating memorable digital experiences." />
-    <title>Manrai Singh - Creative Developer</title>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DBNGMC1871"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Manrai Singh — builds iOS & web apps</title>
+  <meta name="description" content="Manrai Singh is a student and solo iOS and web developer who ships fast. Maker of Workdoro and Ziggy." />
+  <meta name="theme-color" content="#0c0a14" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0a14'/%3E%3Crect x='14' y='12' width='36' height='36' rx='7' fill='%23e8b48c'/%3E%3Crect x='14' y='10' width='36' height='12' rx='5' fill='%23231914'/%3E%3Crect x='21' y='27' width='8' height='11' rx='2' fill='%23fff'/%3E%3Crect x='35' y='27' width='8' height='11' rx='2' fill='%23fff'/%3E%3Crect x='24' y='30' width='4' height='7' rx='1' fill='%23111'/%3E%3Crect x='38' y='30' width='4' height='7' rx='1' fill='%23111'/%3E%3C/svg%3E" />
+  <script type="module" crossorigin src="/assets/index-CeDxP8TF.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CpQ8BSBe.css">
+</head>
+<body>
+  <canvas id="stage" aria-hidden="true"></canvas>
+  <div class="veil" aria-hidden="true"></div>
 
-gtag('config', 'G-DBNGMC1871');
-</script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./assets/css/styles.css" />
-  </head>
-  <body>
-    <div class="noise" aria-hidden="true"></div>
-    <div class="grid-glow" aria-hidden="true"></div>
-    <div class="cursor" aria-hidden="true"><span>VIEW</span></div>
-    <div class="loader" aria-hidden="true">
-      <div class="loader__top"><span>MANRAI®</span><span class="loader__count">000</span></div>
-      <p class="loader__word">Loading the good stuff</p>
-      <div class="loader__line"><i></i></div>
+  <!-- Loader: the desk lamp switch -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__count"><span class="loader__num">0</span></div>
+    <div class="loader__label">warming up the desk</div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"><div class="cursor__ring"><span class="cursor__disc"><span class="cursor__label"></span></span></div><div class="cursor__dot"></div></div>
+
+  <!-- HUD -->
+  <header class="hud">
+    <a class="hud__brand" href="#top" data-goto="0" aria-label="Back to the start">
+      <span class="hud__mark" aria-hidden="true"><i></i><i></i></span>
+      <span class="hud__name">manrai singh</span>
+    </a>
+    <div class="hud__chapter" aria-hidden="true"><span class="hud__num">01</span><span class="hud__sep">/06</span><span class="hud__title">hello</span></div>
+    <div class="hud__actions">
+      <button class="pill pill--sound" type="button" aria-pressed="false" title="Lo-fi on the headphones"><span class="eq"><i></i><i></i><i></i></span><span class="pill__t">sound</span></button>
     </div>
+  </header>
 
-    <header class="nav shell">
-      <a class="brand magnetic" href="#top" aria-label="Home">MS<span>®</span></a>
-      <div class="nav__status"><i></i> Available for select projects</div>
-      <nav>
-        <a class="magnetic" href="#work">Work</a>
-        <a class="magnetic" href="#about">About</a>
-        <a class="magnetic" href="mailto:smanraisingh@gmail.com">Let’s talk ↗</a>
-      </nav>
-      <button class="menu-btn" aria-label="Toggle menu">Menu</button>
-    </header>
+  <nav class="chapters" aria-label="Jump to">
+    <button type="button" data-goto="0"><span>hello</span></button>
+    <button type="button" data-goto="1"><span>about</span></button>
+    <button type="button" data-goto="2"><span>workdoro</span></button>
+    <button type="button" data-goto="3"><span>ziggy</span></button>
+    <button type="button" data-goto="4"><span>projects</span></button>
+    <button type="button" data-goto="5"><span>contact</span></button>
+  </nav>
 
-    <main id="top">
-      <section class="hero shell">
-        <div class="hero__eyebrow reveal">Independent creative developer<br />Based in India · Working worldwide</div>
-        <div class="hero__console reveal" data-depth=".08">
-          <div class="console__top"><span></span><span></span><span></span><i>portfolio.tsx</i></div>
-          <pre><code><span>const</span> Manrai = await build({
-  stack: ["ideas", "code", "more code"],
-  shippedProjects: 6,
-  currentlyBuilding: "Workdoro",
-});</code></pre>
-        </div>
-        <h1 class="hero__title" aria-label="TURNING IDEAS
-INTO REAL
-PRODUCTS.">
-          <span class="title-row"><span>TURNING IDEAS</span></span>
-          <span class="title-row title-row--indent"><span>INTO REAL</span></span>
-          <span class="title-row"><span>PRODUCTS.<i>.</i></span></span>
-        </h1>
-        <div class="hero__footer reveal">
-          <p>CSE student, builder and founder.
-Shipping iOS apps, AI tools
-and websites people actually use.</p>
-          <a class="scroll-cue magnetic" href="#work"><span>↓</span> Selected work · 2022—26</a>
-        </div>
-        <div class="hero__scene" aria-hidden="true" data-depth=".18">
-          <div class="scene__ring"></div>
-          <div class="scene__cube">
-            <span></span><span></span><span></span>
-          </div>
-          <div class="hero__orb"><div class="orb__core"></div></div>
-        </div>
-      </section>
+  <!-- Speech bubble that follows the character -->
+  <div class="bubble" aria-live="polite">
+    <div class="bubble__inner">
+      <p class="bubble__text"></p>
+      <div class="bubble__actions"></div>
+    </div>
+  </div>
 
-      <section class="manifesto" aria-label="Manifesto">
-        <div class="marquee"><div class="marquee__track">
-          <span>IDEAS TO PRODUCTS</span><i>/</i> <span>AI COMPANIONS</span><i>/</i> <span>CHROME EXTENSIONS</span><i>/</i> <span>IOS APPS</span><i>/</i> <span>SHIPPED PROJECTS</span><i>/</i>
+  <!-- Labels for skill notes -->
+  <div class="tags" aria-hidden="true"></div>
 
-<span>IDEAS TO PRODUCTS</span><i>/</i> <span>AI COMPANIONS</span><i>/</i> <span>CHROME EXTENSIONS</span><i>/</i> <span>IOS APPS</span><i>/</i> <span>SHIPPED PROJECTS</span><i>/</i>
-
-        </div></div>
-      </section>
-
-      <section class="stats shell reveal" aria-label="Build highlights">
-        <div><span data-count="07">00</span><p>Personal Products</p></div>
-        <div><span data-count="03">00</span><p>Client Projects</p></div>
-        <div><span data-count="04">00</span><p>Hackathons Won</p></div>
-        <div><span>∞</span><p>Ideas Built</p></div>
-      </section>
-
-      <section class="work shell" id="work">
-        <div class="section-head reveal">
-          <p><span>01</span> Selected projects</p>
-          <p>A few things I’m proud of<br />No filler. Pinky promise.</p>
-        </div>
-        <div class="projects" id="project-list"></div>
-      </section>
-
-      <section class="statement shell">
-        <p class="statement__label reveal">What I believe</p>
-        <p class="statement__text split-text">The internet has enough beige. I create digital experiences with a pulse — the kind you remember after closing the tab.</p>
-      </section>
-
-      <section class="about shell" id="about">
-        <div class="section-head reveal">
-          <p><span>02</span> About / capabilities</p>
-          <p>Part designer. Part developer.<br />Entirely too curious.</p>
-        </div>
-        <div class="about__grid">
-          <div class="about__portrait reveal" data-tilt>
-            <div class="portrait__face"><span>MS</span></div>
-            <div class="portrait__tag"><a href="https://github.com/ManraiSingh">CURRENTLY BUILDING WORKDORO ↗</a> </div>
-          </div>
-          <div class="about__copy reveal">
-            <p>I'm Manrai Singh, a Computer Science student
-and full-stack developer passionate about
-building products from scratch.
-
-            <p>
-I've designed and launched two iOS apps on the
-App Store, built AI tools and Chrome extensions,
-and shipped client websites. Right now I'm also a
-UI/UX &amp; front-end intern at ReXruiters, building an
-AI-powered recruitment platform in Next.js.
-
-My goal is simple:
-build products that people genuinely enjoy using.</p>
-            <div class="services">
-              <div><span>01</span><p>iOS App Development</p><i>SwiftUI apps, widgets, Live Activities and iCloud sync</i></div>
-              <div><span>02</span><p>AI Product Development</p><i>Chrome extensions, AI integrations and automation</i></div>
-              <div><span>03</span><p>Full Stack Development</p><i>Modern web applications and SaaS platforms</i></div>
-              <div><span>04</span><p>Startup MVP Development</p><i>Taking ideas from concept to launch</i></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact" id="contact">
-        <div class="contact__orb" aria-hidden="true"></div>
-        <div class="shell contact__inner">
-          <p class="reveal">Have a strange idea?</p>
-          <a class="contact__link" href="mailto:smanraisingh@gmail.com">
-            <span class="title-row"><span>LET’S MAKE</span></span>
-            <span class="title-row"><span>IT REAL ↗</span></span>
-          </a>
-          <div class="contact__footer">
-            <div><span>Say hello</span><a href="mailto:smanraisingh@gmail.com">smanraisingh@gmail.com</a></div>
-            <div><span>Follow along</span><a href="https://x.com/ManraiSingh" target="_blank" rel="noopener">X ↗</a><a href="https://www.linkedin.com/in/manrai-singh/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/ManraiSingh" target="_blank" rel="noopener">GitHub ↗</a><a href="./assets/Manrai_Singh_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a></div>
-            <div><span>Local time</span><p id="local-time">IST 00:00</p></div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <dialog class="project-modal" id="project-modal">
-      <button class="modal__close magnetic" aria-label="Close project">Close ×</button>
-      <div class="modal__content"></div>
-    </dialog>
-
-    <dialog class="wip-modal" id="wip-modal">
-      <div class="wip__card">
-        <div class="wip__bar">
-          <span></span><span></span><span></span>
-          <i class="wip__file">project.swift</i>
-        </div>
-        <pre class="wip__code"><code><span class="c">// status: still cooking 👨‍💻</span>
-<span class="k">while</span> (!shipped) {
-  <span class="v">build</span>();
-  <span class="v">refactor</span>();
-  <span class="v">drinkCoffee</span>(<span class="n">∞</span>);
-}</code></pre>
-        <div class="wip__body">
-          <p class="wip__tag">Work in progress</p>
-          <h3><span class="wip__name">This project</span> is still being built.</h3>
-          <p class="wip__sub">I'm busy crafting this one pixel by pixel. Check back soon, it'll be worth the wait.</p>
-        </div>
-        <button class="wip__close magnetic">Got it ↗</button>
+  <!-- Contact screen, projected onto the laptop -->
+  <div class="screen" id="contact">
+    <div class="screen__bar"><i></i><i></i><i></i><span>say-hi.app</span></div>
+    <div class="screen__body">
+      <p class="screen__kicker">open for work</p>
+      <h2 class="screen__title">Let’s build<br />something good.</h2>
+      <p class="screen__copy">Paid internships abroad, and freelance websites and apps.</p>
+      <div class="screen__links">
+        <a class="key" href="mailto:smanraisingh@gmail.com">email ↗</a>
+        <a class="key" href="https://github.com/ManraiSingh" target="_blank" rel="noopener">github ↗</a>
+        <a class="key" href="https://www.linkedin.com/in/manrai-singh/" target="_blank" rel="noopener">linkedin ↗</a>
+        <a class="key" href="https://x.com/ManraiSingh" target="_blank" rel="noopener">x ↗</a>
       </div>
-    </dialog>
+      <button class="screen__again" type="button" data-goto="0">↺ ride again</button>
+    </div>
+  </div>
 
-    <script src="./assets/js/app.js"></script>
-  </body>
+  <!-- Screenshot viewer -->
+  <div class="viewer" role="dialog" aria-modal="true" aria-label="Screenshots" hidden>
+    <button class="viewer__close" type="button" aria-label="Close">✕</button>
+    <button class="viewer__nav viewer__nav--prev" type="button" aria-label="Previous">←</button>
+    <figure class="viewer__fig"><img alt="" /><figcaption></figcaption></figure>
+    <button class="viewer__nav viewer__nav--next" type="button" aria-label="Next">→</button>
+  </div>
+
+  <div class="hint" aria-hidden="true"><span class="hint__mouse"><i></i></span><span>scroll to ride</span></div>
+  <div class="trip" aria-hidden="true"><div class="trip__bar"><span></span></div></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Real content for screen readers, search engines and the no-WebGL fallback -->
+  <main class="content" id="top">
+    <section>
+      <h1>Manrai Singh</h1>
+      <p>Student, and solo iOS and web developer. I build apps from idea to App Store on my own, with AI coding tools as my pit crew, so I ship fast.</p>
+    </section>
+    <section>
+      <h2>Workdoro</h2>
+      <p>A cozy pixel-art productivity app: a sleepy pixel town that wakes up as you get things done.</p>
+      <p><a href="https://apps.apple.com/app/id6831786258" target="_blank" rel="noopener">Workdoro on the App Store</a></p>
+      <div class="shots"><img src="/img/wd-01-town.webp" alt="Workdoro town" width="900" height="1956" loading="lazy" /><img src="/img/wd-02-tasks.webp" alt="Workdoro tasks at the post office" width="900" height="1956" loading="lazy" /><img src="/img/wd-03-cafe.webp" alt="Workdoro focus café" width="900" height="1956" loading="lazy" /><img src="/img/wd-04-habits.webp" alt="Workdoro habit greenhouse" width="900" height="1956" loading="lazy" /></div>
+    </section>
+    <section>
+      <h2>Ziggy</h2>
+      <p>A pet app for couples: two partners raise one little puppy together, from two phones.</p>
+      <p><a href="https://apps.apple.com/app/id6785883853" target="_blank" rel="noopener">Ziggy on the App Store</a></p>
+      <div class="shots"><img src="/img/zg-01_home.webp" alt="Ziggy home" width="900" height="1957" loading="lazy" /><img src="/img/zg-03_feed.webp" alt="Feeding Ziggy" width="900" height="1957" loading="lazy" /><img src="/img/zg-17_park_walk.webp" alt="Walking Ziggy in the park" width="900" height="1957" loading="lazy" /><img src="/img/zg-10_scrapbook.webp" alt="The couple's scrapbook" width="900" height="1957" loading="lazy" /></div>
+    </section>
+    <section>
+      <h2>More projects</h2>
+      <h3>Ziggy AI</h3><p>An AI companion Chrome extension that understands the page you’re on. <a href="https://chromewebstore.google.com/detail/omapeelmihfdaliinnmbgpficaliocfl" target="_blank" rel="noopener">Chrome Web Store</a></p>
+      <img src="/img/proj-ziggy-ai.webp" alt="Ziggy AI in a browser" width="1536" height="1024" loading="lazy" />
+      <h3>Focus Tab</h3><p>A distraction-free new tab for focus and daily productivity. <a href="https://chromewebstore.google.com/detail/leiofepjjglilgnegnnppaglgdnpieen" target="_blank" rel="noopener">Chrome Web Store</a></p>
+      <img src="/img/proj-focustab.webp" alt="Focus Tab new tab page" width="1536" height="1024" loading="lazy" />
+      <h3>CR Finance</h3><p>A website designed and built for a financial advisory firm. <a href="https://crfinancialadvisors.com/" target="_blank" rel="noopener">Visit site</a></p>
+      <img src="/img/proj-crfinance.webp" alt="CR Finance website on laptop and phone" width="1536" height="1024" loading="lazy" />
+    </section>
+    <section><h2>Contact</h2><p><a href="mailto:smanraisingh@gmail.com">smanraisingh@gmail.com</a> · <a href="https://github.com/ManraiSingh">GitHub</a> · <a href="https://www.linkedin.com/in/manrai-singh/">LinkedIn</a> · <a href="https://x.com/ManraiSingh">X</a></p></section>
+  </main>
+
+  <div class="track" aria-hidden="true"></div>
+</body>
 </html>
