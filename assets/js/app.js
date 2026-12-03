@@ -1,39 +1,47 @@
 const portfolio = {
   projects: [
     {
-number: "01",
+  number: "01",
+  title: "WORKDORO",
+  year: "2026",
+  type: "iOS Productivity App",
+  blurb: "A cozy pixel-art town where getting things done makes the whole neighborhood come alive.",
+  story: "Workdoro is a cozy productivity town for iPhone and iPad, live on the App Store. Pip turns everyday phrases like \u201cgym every monday 7am\u201d into repeating tasks, Mo keeps notes as pages of her book, Bea runs a focus caf\u00e9, Juniper grows habits into plants and Rosie turns finished work into treats. The town follows real time, seasons and weather, with Home Screen widgets, a Live Activity in the Dynamic Island, iCloud sync, and a Together House where people around the world co-work side by side, complete with a weekly Wall of Fame. Designed, built and launched solo in SwiftUI.",
+  image: "./assets/images/workdoro.webp",
+  link: "https://apps.apple.com/us/app/workdoro-cozy-pomodoro-timer/id6831786258"
+},
+    {
+number: "02",
 title: "ZIGGY - PET FOR COUPLES",
 year: "2026",
 type: "iOS Startup",
 blurb: "A shared digital pet and widget designed to help couples stay connected through everyday interactions.",
-story: "Ziggy - Pet for Couples is an iOS relationship app centered around a virtual companion that both partners raise together. Built using SwiftUI, WidgetKit and Firebase, the experience turns simple actions like feeding, playing and sharing moments into a fun way of maintaining connection across distance.",
+story: "Ziggy - Pet for Couples is an iOS relationship app centered around a virtual companion that both partners raise together. Built with SwiftUI, WidgetKit and Firebase real-time sync, it turns feeding, playing, doodling and sharing moments into a fun way of staying connected across distance. It has reached around 500 users and earns revenue through an optional subscription built with RevenueCat.",
 image: "./assets/images/ziggy-for-two.webp",
-// inProgress: true,
 link: "https://apps.apple.com/us/app/ziggy-pet-for-couples/id6785883853"
-}
-,
+},
     {
-number: "02",
+number: "03",
 title: "ZIGGY AI",
 year: "2025",
 type: "AI Chrome Extension",
 blurb: "An AI companion that lives inside your browser and understands what you're viewing.",
-story: "Ziggy AI is a context-aware Chrome extension that helps users interact with web content without switching tabs. It can understand the current page, answer questions, summarize information and provide assistance directly inside the browsing experience through a playful virtual companion.",
+story: "Ziggy AI is a context-aware Chrome extension that helps users interact with web content without switching tabs. It can understand the current page, answer questions, summarize information and provide assistance directly inside the browsing experience through a playful virtual companion, backed by a Node.js and Express server that keeps API keys off the client.",
 image: "./assets/images/ziggy-ai.webp",
 link: "https://chromewebstore.google.com/detail/omapeelmihfdaliinnmbgpficaliocfl"
 },
     {
-number: "03",
+number: "04",
 title: "FOCUS TAB",
 year: "2024",
 type: "Productivity Extension",
 blurb: "A distraction-free new tab experience built for focus, organization and daily productivity.",
-story: "Focus Tab transforms the default browser tab into a personal productivity hub. It combines task management, weather updates, focus tools, quick shortcuts and clean design into a single workspace that helps users start every browsing session with intention.",
+story: "Focus Tab transforms the default browser tab into a personal productivity hub. It combines a Pomodoro timer, music, tasks, weather, a clock and custom backgrounds in a single calm workspace. Published on the Chrome Web Store, where it has 90+ users and a 4.9/5 rating from 11 reviews.",
 image: "./assets/images/focustab.webp",
 link: "https://chromewebstore.google.com/detail/leiofepjjglilgnegnnppaglgdnpieen"
 },
     {
-  number: "04",
+  number: "05",
   title: "CR FINANCE",
   year: "2026",
   type: "Client Website",
